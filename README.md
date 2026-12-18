@@ -5,7 +5,7 @@ Proyek Ujian Akhir Semester Ganjil T.A. 2026/2027
 Mata Kuliah **Pengantar Sains Data (PAS242301)**, Program Studi Statistika
 Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas Jenderal Soedirman
 
-**Kelompok D** | Kelas [A/B/C]
+**Kelompok D** | Kelas [A]
 Dosen pengampu: Dr. Jajang, M.Si. dan Lutfiah Maharani Siniwi, M.Stat.
 
 ---
@@ -22,11 +22,10 @@ Proyek ini membangun model klasifikasi biner yang membedakan pasien **ME/CFS** d
 
 | No | Nama | NIM | Bagian yang Dikerjakan |
 |----|------|-----|------------------------|
-| 1 | [Nama] | [NIM] | [bagian] |
+| 1 | [Avona] | [NIM] | [bagian] |
 | 2 | [Nama] | [NIM] | [bagian] |
 | 3 | [Nama] | [NIM] | [bagian] |
-| 4 | [Nama] | [NIM] | [bagian] |
-| 5 | [Nama] | [NIM] | [bagian] |
+| 4 | [Nama] | [NIM] | [bagian] | 
 
 Kontribusi masing-masing anggota dapat ditelusuri melalui riwayat *commit* pada repositori ini.
 
