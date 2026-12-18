@@ -164,10 +164,10 @@ Notebook dibuat di **Google Colab**.
 
 ## Daftar Luaran Proyek
 
-- [ ] Laporan PDF (BAB I sampai V, Daftar Pustaka, dan Lampiran)
+- [x] Laporan PDF (BAB I sampai V, Daftar Pustaka, dan Lampiran)
 - [x] Notebook `.ipynb` yang dapat dijalankan ulang
 - [x] Dataset (CSV) beserta sumber data
-- [ ] Slide presentasi
+- [x] Slide presentasi
 - [x] Repositori GitHub terdokumentasi (README ini)
 
 ## Referensi
