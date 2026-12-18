@@ -22,10 +22,10 @@ Proyek ini membangun model klasifikasi biner yang membedakan pasien **ME/CFS** d
 
 | No | Nama | NIM | Bagian yang Dikerjakan |
 |----|------|-----|------------------------|
-| 1 | Avona Febrary |K1D025031 | [README] |
-| 2 | [Nama] | [NIM] | [bagian] |
-| 3 | [Nama] | [NIM] | [bagian] |
-| 4 | [Nama] | [NIM] | [bagian] | 
+| 1 | Avona Febrary |K1D025031 | Membuat README |
+| 2 | Akhdan Zaky Aqila | K1D025034 | Upload PPT ke GitHub |
+| 3 | Azzuma Azhar A |K1D025036| Upload Colab ke GitHub |
+| 4 | Aisha Nadin Dynara | K1D025039 Upload Laporan ke GitHub | 
 
 Kontribusi masing-masing anggota dapat ditelusuri melalui riwayat *commit* pada repositori ini.
 
