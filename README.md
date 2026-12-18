@@ -5,7 +5,7 @@ Proyek Ujian Akhir Semester Ganjil T.A. 2026/2027
 Mata Kuliah **Pengantar Sains Data (PAS242301)**, Program Studi Statistika
 Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas Jenderal Soedirman
 
-**Kelompok D** | Kelas [A]
+**Kelompok D** | Kelas A
 Dosen pengampu: Dr. Jajang, M.Si. dan Lutfiah Maharani Siniwi, M.Stat.
 
 ---
